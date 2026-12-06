@@ -82,7 +82,9 @@ file with the appropriate project name.
 
 
 ## INPUT
-![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
+
+<img width="711" height="660" alt="Screenshot 2026-12-06 221317" src="https://github.com/user-attachments/assets/71d6551f-f6e8-48de-984c-3fe9ee063756" />
+
 
 ## OUTPUT
 <img width="883" height="641" alt="Screenshot 2026-11-02 225746" src="https://github.com/user-attachments/assets/29f460cd-a5e3-4c53-91f9-ff1386575e33" />
